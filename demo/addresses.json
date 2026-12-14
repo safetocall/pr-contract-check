@@ -1,0 +1,7 @@
+{
+  "note": "Self-test for this action: the two Base demo addresses that SafeToCall's public sample route also uses.",
+  "base": {
+    "router": "0x2626664c2603336E57B271c5C0b26F421741e481",
+    "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+  }
+}
